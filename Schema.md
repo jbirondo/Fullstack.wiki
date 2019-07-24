@@ -44,3 +44,9 @@ favorite
 | id                | integer       | not null, p - key |  
 | user_id          	| integer       | not null, f-key   |   
 | restaurant_id  	| integer  	    | not null, f-key  	|  
+
+|   	|   	|   	|   	|   	|
+|---	|---	|---	|---	|---	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
