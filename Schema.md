@@ -45,8 +45,8 @@ favorite
 | user_id          	| integer       | not null, f-key   |   
 | restaurant_id  	| integer  	    | not null, f-key  	|  
 
-|   	|   	|   	|   	|   	|
-|---	|---	|---	|---	|---	|
-|   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
+|   column name	|   data type	|   details	|
+|---	        |---	        |---	        |
+|   id	|   	|   	|  
+|   email	|   	|   	|   
+|   	|   	|   	|   
