@@ -14,6 +14,8 @@ restaurants
 |  id	|  integer	|  not null, primary key	|
 |  name	|  string	|  not null	|
 |  capacity	|  integer	|  not null	|
+|  days_open	|  integer	|  not null	|
+|  hours_open	|  time	|  not null	|
 
 reservations
 
@@ -23,6 +25,8 @@ reservations
 |  user_id	|  integer	|  not null, foreign key	|
 |  restaurant_id	|  integer	|  not null, foreign key	|
 |  party_size	|  integer	|  not null	|
+|  reservation_time	|  time	|  not null	|
+|  reservation_date	|  date	|  not null	|
 
 ratings
 
@@ -51,4 +55,12 @@ favorite
 |  user_id	|  integer	|  not null, foreign key	|
 |  restaurant_id	|  integer	|  not null, foreign key	|
 
+restaurant_description
 
+|  column name	|  data type	|  details	|
+|---	|---	|---	|
+|  id	|  integer	|  not null, primary key	|
+|  restaurant_id	| integer	|  not null, foreign key	|
+|  	|  	|  	|
+|  	|  	|  	|
+|  	|  	|  	|
