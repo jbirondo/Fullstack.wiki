@@ -44,9 +44,10 @@ favorite
 | id                | integer       | not null, p - key |  
 | user_id          	| integer       | not null, f-key   |   
 | restaurant_id  	| integer  	    | not null, f-key  	|  
-
+users
 |   column name	|   data type	|   details	|
 |---	        |---	        |---	        |
-|   id	|   	|   	|  
-|   email	|   	|   	|   
-|   	|   	|   	|   
+|   id	|   integer	|  not null, primary key 	|  
+|   email	|  string 	|   not null, unique	|   
+|   password_digest	| string  	| not null  	|   
+| session_token  	| string  	| not null, unique  	|   
