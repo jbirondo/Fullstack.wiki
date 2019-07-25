@@ -1,30 +1,5 @@
 
 
-resverations
-| column name       | data type     | details           |   
-| ---   	        | ---	        | ---	            |
-| id                | integer       | not null, p - key |  
-| user_id          	| integer       | not null, f-key   |   
-| restaurant_id  	| integer  	    | not null, f-key  	|   	
-| party_size  	    | integer  	    | not null  	    |  
-
-ratings
-| column name       | data type     | details           |   
-| ---   	        | ---	        | ---	            |
-| id                | integer       | not null, p - key |  
-| user_id          	| integer       | not null, f-key   |   
-| restaurant_id  	| integer  	    | not null, f-key  	|   	
-| rating  	        | integer  	    | not null  	    |  
-
-reviews
-| column name       | data type     | details           |   
-| ---   	        | ---	        | ---	            |
-| id                | integer       | not null, p - key |  
-| user_id          	| integer       | not null, f-key   |   
-| restaurant_id  	| integer  	    | not null, f-key  	|   	
-| body  	        | string 	    | not null  	    |  
-| timestamps 	    | time 	        | not null  	    |  
-
 favorite
 | column name       | data type     | details           |   
 | ---   	        | ---	        | ---	            |
@@ -57,3 +32,32 @@ reservations
 |  user_id	|  integer	|  not null, foreign key	|
 |  restaurant_id	|  integer	|  not null, foreign key	|
 |  party_size	|  integer	|  not null	|
+
+ratings
+
+|  column name	|  data type	|  details	|
+|---	|---	|---	|
+|  id	|  integer	|  not null, primary key	|
+|  user_id	|  integer	|  not null, foreign key	|
+|  restaurant_id	|  integer	|  not null, foreign key	|
+|  rating	|  integer	|  not null	|
+
+reviews
+
+|  column name	|  data type	|  details	|
+|---	|---	|---	|
+|  id	|  integer	|  not null, primary key	|
+|  user_id	|  integer	|  not null, foreign key	|
+|  restaurant_id	|  integer	|  not null, foreign key	|
+|  body	|  string	|  not null	|
+|  timestamps	|  time	|  not null	|
+
+favorite
+
+|  column name	|  data type	|  details	|
+|---	|---	|---	|
+|  id	|  integer	|  not null, primary key	|
+|  user_id	|  integer	|  not null, foreign key	|
+|  restaurant_id	|  integer	|  not null, foreign key	|
+
+
