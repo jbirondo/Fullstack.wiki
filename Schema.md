@@ -87,6 +87,7 @@ menu_items
 |  menu_id	|  integer	|  not null, foreign key	|
 |  dish_name	|  string	|  not null	|
 |  dish_description	|  string	|  not null	|
+|  dish_price	|  integer	|  	|
 
 photos
 
