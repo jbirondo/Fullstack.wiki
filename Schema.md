@@ -33,6 +33,7 @@ favorite
 | restaurant_id  	| integer  	    | not null, f-key  	|  
  
 users
+
 |  column name	|  data type	|  details	|
 |---	|---	|---	|
 |  id	|  integer	|  not null, primary key	|
@@ -41,6 +42,7 @@ users
 |  session_token	|  string	|  not null, unique	|
 
 restaurants 
+
 |  column name	|  data type	|  details	|
 |---	|---	|---	|
 |  id	|  integer	|  not null, primary key	|
@@ -48,6 +50,7 @@ restaurants
 |  capacity	|  integer	|  not null	|
 
 reservations
+
 |  column name	|  data type	|  details	|
 |---	|---	|---	|
 |  id	|  integer	|  not null, primary key	|
