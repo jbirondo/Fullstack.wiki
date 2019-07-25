@@ -47,7 +47,7 @@ reviews
 |  body	|  string	|  not null	|
 |  timestamps	|  time	|  not null	|
 
-favorite
+favorites
 
 |  column name	|  data type	|  details	|
 |---	|---	|---	|
@@ -55,12 +55,43 @@ favorite
 |  user_id	|  integer	|  not null, foreign key	|
 |  restaurant_id	|  integer	|  not null, foreign key	|
 
-restaurant_description
+restaurant_descriptions
 
 |  column name	|  data type	|  details	|
 |---	|---	|---	|
 |  id	|  integer	|  not null, primary key	|
 |  restaurant_id	| integer	|  not null, foreign key	|
-|  	|  	|  	|
-|  	|  	|  	|
-|  	|  	|  	|
+|  address	|  string	|  not null	|
+|  neighborhood	|  string	|  not null	|
+|  hours_of_operation	| time	|  not null	|
+|  cuisines	|  string	|  not null	|
+|  dining_style	|  string	|  not null	|
+|  dress_code	|  string	|  not null	|
+|  payment_options	|  string	|  not null	|
+|  executive_chef	|  string	|  not null	|
+|  website	|  string	|  not null	|
+|  phone_number	|  string	|  not null	|
+
+menus
+
+|  column name	|  data type	|  details	|
+|---	|---	|---	|
+|  id	|  integer	|  not null, primary key	|
+|  restaurant_id	|  integer	|  not null, foreign key	|
+
+menu_items
+
+|  column name	|  data type	|  details	|
+|---	|---	|---	|
+|  id	|  integer	|  not null, primary key	|
+|  menu_id	|  integer	|  not null, foreign key	|
+|  dish_name	|  string	|  not null	|
+|  dish_description	|  string	|  not null	|
+
+photos
+
+|  column name	|  data type	|  details	|
+|---	|---	|---	|
+|  id	|  integer	|  not null, primary key	|
+|  user_id	|  integer	|  not null, foreign key	|
+|  description	|  string	|  not null	|
